@@ -1,7 +1,7 @@
 {
   "name": "Atlas Koleji",
   "short_name": "Atlas Koleji",
-  "description": "Atlas Koleji: ortaokul ve lisede ders programı, kulüpler, akademik takvim ve ön kayıt. Demo site; içerik kurgusaldır.",
+  "description": "Atlas Koleji: ortaokul ve lisede ders programı, kulüpler, akademik takvim ve ön kayıt.; içerik kurgusaldır.",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",
